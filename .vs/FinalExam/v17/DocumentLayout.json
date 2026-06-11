@@ -1,0 +1,631 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\CFF\\Desktop\\FinalExam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\areas\\admin\\controllers\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:areas\\admin\\controllers\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\utilities\\enum\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:utilities\\enum\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\viewmodel\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:viewmodel\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\viewmodel\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:viewmodel\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CFF\\Desktop\\FinalExam\\Migrations\\20260611071450_Rule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260611071450_Rule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\dal\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:dal\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\model\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:model\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\areas\\admin\\views\\game\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:areas\\admin\\views\\game\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\areas\\admin\\views\\game\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:areas\\admin\\views\\game\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\areas\\admin\\viewmodel\\updatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:areas\\admin\\viewmodel\\updatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\areas\\admin\\views\\game\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:areas\\admin\\views\\game\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\areas\\admin\\viewmodel\\createvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:areas\\admin\\viewmodel\\createvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\utilities\\extentions\\filevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:utilities\\extentions\\filevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\areas\\admin\\views\\game\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:areas\\admin\\views\\game\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\utilities\\enum\\filesize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:utilities\\enum\\filesize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\model\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:model\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\wwwroot\\assets\\images\\categories-03.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:wwwroot\\assets\\images\\categories-03.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CFF\\Desktop\\FinalExam\\Migrations\\20260611052552_Initttt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260611052552_Initttt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CFF\\Desktop\\FinalExam\\Migrations\\20260611052519_Inittt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260611052519_Inittt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|c:\\users\\cff\\desktop\\finalexam\\model\\baseentity\\base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B4180A-991A-46A1-B547-C39A4C5ACE35}|FinalExam.csproj|solutionrelative:model\\baseentity\\base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 26,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Utilities\\Enum\\UserRole.cs",
+              "RelativeDocumentMoniker": "Utilities\\Enum\\UserRole.cs",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Utilities\\Enum\\UserRole.cs",
+              "RelativeToolTip": "Utilities\\Enum\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T07:50:44.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\ViewModel\\LoginVM.cs",
+              "RelativeDocumentMoniker": "ViewModel\\LoginVM.cs",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\ViewModel\\LoginVM.cs",
+              "RelativeToolTip": "ViewModel\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T07:33:35.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T07:33:24.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20260611071450_Rule.cs",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Migrations\\20260611071450_Rule.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260611071450_Rule.cs",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Migrations\\20260611071450_Rule.cs",
+              "RelativeToolTip": "Migrations\\20260611071450_Rule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T07:14:50.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-11T05:30:41.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T07:14:20.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\ViewModel\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "ViewModel\\RegisterVM.cs",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\ViewModel\\RegisterVM.cs",
+              "RelativeToolTip": "ViewModel\\RegisterVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T07:10:09.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Model\\AppUser.cs",
+              "RelativeDocumentMoniker": "Model\\AppUser.cs",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Model\\AppUser.cs",
+              "RelativeToolTip": "Model\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T07:01:35.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAmwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T07:01:19.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\Views\\Game\\Update.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Game\\Update.cshtml",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\Views\\Game\\Update.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Game\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T06:50:38.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UpdateVM.cs",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\ViewModel\\UpdateVM.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModel\\UpdateVM.cs",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\ViewModel\\UpdateVM.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModel\\UpdateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T06:50:02.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\Views\\Game\\Detail.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Game\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\Views\\Game\\Detail.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Game\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T06:38:20.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FileValidator.cs",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Utilities\\Extentions\\FileValidator.cs",
+              "RelativeDocumentMoniker": "Utilities\\Extentions\\FileValidator.cs",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Utilities\\Extentions\\FileValidator.cs",
+              "RelativeToolTip": "Utilities\\Extentions\\FileValidator.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAqwDUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T06:13:22.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FileSize.cs",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Utilities\\Enum\\FileSize.cs",
+              "RelativeDocumentMoniker": "Utilities\\Enum\\FileSize.cs",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Utilities\\Enum\\FileSize.cs",
+              "RelativeToolTip": "Utilities\\Enum\\FileSize.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T06:12:31.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\ViewModel\\CreateVM.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModel\\CreateVM.cs",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\ViewModel\\CreateVM.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModel\\CreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T06:05:05.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\Views\\Game\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Game\\Create.cshtml",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\Views\\Game\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Game\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T06:04:24.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\Views\\Game\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Game\\Index.cshtml",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\Views\\Game\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Game\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T05:54:51.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameController.cs",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\Controllers\\GameController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\GameController.cs",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\Controllers\\GameController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\GameController.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T05:53:38.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T05:46:43.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T05:46:34.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T05:46:22.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAOQAAAAAAAAAAAAAwDQBAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T05:46:05.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T05:45:59.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-06-11T05:44:50.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "categories-03.jpg - Bitmap [235x220, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\wwwroot\\assets\\images\\categories-03.jpg",
+              "RelativeDocumentMoniker": "wwwroot\\assets\\images\\categories-03.jpg",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\wwwroot\\assets\\images\\categories-03.jpg - Bitmap [235x220, 24 bit, JPG]",
+              "RelativeToolTip": "wwwroot\\assets\\images\\categories-03.jpg - Bitmap [235x220, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-06-11T05:37:18.527Z",
+              "EditorCaption": " - Bitmap [235x220, 24 bit, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T05:28:08.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAADoAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T05:27:58.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAvwF4AAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T05:27:40.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T05:27:28.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T05:28:16.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20260611052552_Initttt.cs",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Migrations\\20260611052552_Initttt.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260611052552_Initttt.cs",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Migrations\\20260611052552_Initttt.cs",
+              "RelativeToolTip": "Migrations\\20260611052552_Initttt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T05:25:52.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "20260611052519_Inittt.cs",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Migrations\\20260611052519_Inittt.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260611052519_Inittt.cs",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Migrations\\20260611052519_Inittt.cs",
+              "RelativeToolTip": "Migrations\\20260611052519_Inittt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T05:25:20.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwB0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T05:21:48.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\DAL\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DAL\\Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\DAL\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "DAL\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T05:19:26.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Model\\Game.cs",
+              "RelativeDocumentMoniker": "Model\\Game.cs",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Model\\Game.cs",
+              "RelativeToolTip": "Model\\Game.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T05:14:17.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Base.cs",
+              "DocumentMoniker": "C:\\Users\\CFF\\Desktop\\FinalExam\\Model\\BaseEntity\\Base.cs",
+              "RelativeDocumentMoniker": "Model\\BaseEntity\\Base.cs",
+              "ToolTip": "C:\\Users\\CFF\\Desktop\\FinalExam\\Model\\BaseEntity\\Base.cs",
+              "RelativeToolTip": "Model\\BaseEntity\\Base.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T05:12:56.272Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
